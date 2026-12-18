@@ -7,7 +7,7 @@ function Home() {
       <div className="home-content">
         <div className="home-text">
           <h3>
-            Hi! I Am <span>Aman Kumar</span>
+            Hi! I am <span>Aman Kumar</span>
           </h3>
 
           <h1>
@@ -16,7 +16,7 @@ function Home() {
 
           <p>
             Hi, I'm a passionate Frontend Developer skilled in HTML, CSS,
-            JavaScript, and React.js. I love creating responsive, user-friendly,
+            JavaScript and React.js. I love creating responsive user-friendly
             and visually appealing websites.
           </p>
           <div className="home-buttons">
